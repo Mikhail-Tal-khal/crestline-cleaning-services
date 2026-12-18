@@ -20,7 +20,7 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.siteUrl),
   alternates: { canonical: "/" },
-  verification: { google: "YV19Ew-KgvvQpWEOxkhFF2SxJlL5ZbtYob78peO4yrM" },
+  verification: { google: "1CjQLeS7Z7jUwTeleuB-rvgN8ng9WjS3hOE6l6dHxzc" },
   title: {
     default: "Crestline Cleaning Services | Professional Cleaning in Mombasa",
     template: "%s | Crestline Cleaning Services",
