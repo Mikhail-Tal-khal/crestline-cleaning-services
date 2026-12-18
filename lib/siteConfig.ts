@@ -14,12 +14,12 @@ export const siteConfig = {
   tagline: "Cleaner Spaces, Healthier Environments.",
   email: "cleaningservices.crestline@gmail.com",
   website: "www.crestlinestrategies.co.ke",
-  siteUrl: "https://www.crestlinestrategies.co.ke",
+  siteUrl: "https://www.crestlinecleaningservices.co.ke",
   location: "Mombasa, Kenya",
   serviceArea: "Mombasa and surrounding locations by quotation",
 
   /** Phone number — shown across the site (tel links strip spaces). */
-  phone: "+254 180 831835",
+  phone: "+254 741 117180",
 
   /** Social channels — add real values and the buttons go live by themselves. */
   social: {
