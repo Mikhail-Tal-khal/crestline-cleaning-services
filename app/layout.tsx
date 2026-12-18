@@ -19,6 +19,7 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.siteUrl),
+  alternates: { canonical: "/" },
   title: {
     default: "Crestline Cleaning Services | Professional Cleaning in Mombasa",
     template: "%s | Crestline Cleaning Services",
@@ -66,7 +67,7 @@ export const metadata: Metadata = {
   },
 };
 
-/** LocalBusiness structured data — no ratings, hours, prices, coordinates or street address. */
+/** LocalBusiness structured data — no ratings, prices, coordinates or street address. */
 function localBusinessJsonLd() {
   return {
     "@context": "https://schema.org",
@@ -75,16 +76,41 @@ function localBusinessJsonLd() {
     parentOrganization: {
       "@type": "Organization",
       name: siteConfig.parentCompany,
-      url: siteConfig.siteUrl,
+      url: `https://${siteConfig.website}`,
     },
     email: siteConfig.email,
+    telephone: siteConfig.phone,
     url: siteConfig.siteUrl,
-    address: {
-      "@type": "PostalAddress",
-      addressLocality: "Mombasa",
-      addressCountry: "KE",
-    },
-    areaServed: { "@type": "City", name: "Mombasa" },
+    areaServed: [
+      { "@type": "City", name: "Mombasa, Kenya" },
+      { "@type": "Place", name: "Kisauni, Mombasa, Kenya" },
+      { "@type": "Place", name: "Bamburi, Mombasa, Kenya" },
+      { "@type": "Place", name: "Nyali, Mombasa, Kenya" },
+      { "@type": "Place", name: "Shanzu, Mombasa, Kenya" },
+      { "@type": "Place", name: "Mtwapa, Mombasa, Kenya" },
+      { "@type": "Place", name: "Mombasa Island, Kenya" },
+      { "@type": "Place", name: "Likoni, Mombasa, Kenya" },
+      { "@type": "Place", name: "Kizingo, Mombasa, Kenya" },
+      { "@type": "Place", name: "Changamwe, Mombasa, Kenya" },
+      { "@type": "Place", name: "Mikindani, Mombasa, Kenya" },
+      { "@type": "Place", name: "Tudor, Mombasa, Kenya" },
+      { "@type": "Place", name: "Jomvu Kuu, Mombasa, Kenya" },
+    ],
+    openingHoursSpecification: [
+      {
+        "@type": "OpeningHoursSpecification",
+        dayOfWeek: [
+          "https://schema.org/Monday",
+          "https://schema.org/Tuesday",
+          "https://schema.org/Wednesday",
+          "https://schema.org/Thursday",
+          "https://schema.org/Friday",
+          "https://schema.org/Saturday",
+        ],
+        opens: "00:00",
+        closes: "23:59",
+      },
+    ],
     slogan: siteConfig.tagline,
     hasOfferCatalog: {
       "@type": "OfferCatalog",
